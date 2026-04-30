@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ardenfall Archives</title>
+
+<style>
+    body {
+        margin: 0;
+        background-color: #0a0a0a;
+        color: #d6d6d6;
+        font-family: "Courier New", monospace;
+        overflow-x: hidden;
+    }
+
+    header {
+        text-align: center;
+        padding: 40px 20px;
+        border-bottom: 1px solid #333;
+    }
+
+    header h1 {
+        font-size: 3em;
+        letter-spacing: 3px;
+        color: #ffffff;
+        text-shadow: 0 0 10px rgba(255,255,255,0.2);
+    }
+
+    header p {
+        font-size: 0.9em;
+        color: #888;
+    }
+
+    nav {
+        text-align: center;
+        padding: 15px;
+        border-bottom: 1px solid #222;
+    }
+
+    nav a {
+        color: #aaa;
+        margin: 0 15px;
+        text-decoration: none;
+        transition: 0.3s;
+    }
+
+    nav a:hover {
+        color: #fff;
+        text-shadow: 0 0 5px #fff;
+    }
+
+    section {
+        max-width: 800px;
+        margin: auto;
+        padding: 40px 20px;
+    }
+
+    .glitch {
+        color: white;
+        position: relative;
+        font-size: 1.2em;
+        animation: glitch 2s infinite;
+    }
+
+    @keyframes glitch {
+        0% { text-shadow: 2px 0 red, -2px 0 blue; }
+        20% { text-shadow: -2px 0 red, 2px 0 blue; }
+        40% { text-shadow: 2px 2px red, -2px -2px blue; }
+        60% { text-shadow: -2px -2px red, 2px 2px blue; }
+        80% { text-shadow: 2px 0 red, -2px 0 blue; }
+        100% { text-shadow: 0 0 5px white; }
+    }
+
+    .log {
+        background: #111;
+        padding: 15px;
+        margin: 20px 0;
+        border-left: 3px solid #444;
+    }
+
+    footer {
+        text-align: center;
+        font-size: 0.8em;
+        padding: 20px;
+        color: #555;
+        border-top: 1px solid #222;
+    }
+
+    .hidden {
+        color: #0a0a0a;
+        user-select: none;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>ARDENFALL ARCHIVES</h1>
+    <p>Est. 1971 — Internal Records Only</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#facade">Facade</a>
+    <a href="#victims">Victims</a>
+    <a href="#logs">Recovered Logs</a>
+</nav>
+
+<section id="about">
+    <h2>About Ardenfall</h2>
+    <p>
+        In 1971, children began vanishing from the quiet town of Ardenfall.
+        At first, it was dismissed. Runaways. Imagination. Miscounted names.
+    </p>
+
+    <p>
+        But then... some of them came back.
+    </p>
+
+    <p class="glitch">
+        Not all of them were the same.
+    </p>
+</section>
+
+<section id="facade">
+    <h2>Entity: "Facade"</h2>
+    <p>
+        No confirmed visual record exists.
+        Descriptions vary.
+    </p>
+
+    <div class="log">
+        "It stands where you're not looking."
+    </div>
+
+    <div class="log">
+        "It learns your voice before you speak."
+    </div>
+
+    <div class="log">
+        "It doesn't take you. It replaces you."
+    </div>
+</section>
+
+<section id="victims">
+    <h2>Known Victims</h2>
+
+    <div class="log">
+        <strong>Case #01:</strong> Male, age 10 — Returned after 3 days.
+        <br>Behavior: Silent. Mimics speech delay.
+    </div>
+
+    <div class="log">
+        <strong>Case #04:</strong> Female, age 11 — Found near wooded area.
+        <br>Note: Repeated phrase: "That’s not me."
+    </div>
+
+    <div class="log">
+        <strong>Case #09:</strong> Unknown — No official record.
+        <br>Status: Exists in photographs but not in files.
+    </div>
+
+</section>
+
+<section id="logs">
+    <h2>Recovered Logs</h2>
+
+    <p>
+        Pieces of messages were found scattered across Ardenfall.
+        Most are incomplete.
+    </p>
+
+    <div class="log">
+        "DO NOT FOLLOW THEM AFTER SUNSET"
+    </div>
+
+    <div class="log">
+        "IF YOU SEE YOURSELF... RUN"
+    </div>
+
+    <div class="log glitch">
+        "IT ALREADY KNOWS YOU ARE HERE"
+    </div>
+
+    <p class="hidden">
+        you were not supposed to find this
+    </p>
+
+</section>
+
+<footer>
+    <p>Ardenfall Archives © 1971 — Unauthorized access prohibited</p>
+</footer>
+
+</body>
+</html>
